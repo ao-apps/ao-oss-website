@@ -82,6 +82,7 @@ binding.setVariable('upstreamProjects', [
   // No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-javadoc-offline</artifactId><classifier>javadoc</classifier>
   // No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-javadoc-resources</artifactId><classifier>javadoc</classifier>
   'lang', // <groupId>com.aoapps</groupId><artifactId>ao-lang</artifactId><classifier>javadoc</classifier>
+  'maven-repository-cache', // <groupId>com.aoapps</groupId><artifactId>ao-maven-repository-cache</artifactId><classifier>javadoc</classifier>
   'messaging/api', // <groupId>com.aoapps</groupId><artifactId>ao-messaging-api</artifactId><classifier>javadoc</classifier>
   'messaging/base', // <groupId>com.aoapps</groupId><artifactId>ao-messaging-base</artifactId><classifier>javadoc</classifier>
   // No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-messaging-bom</artifactId><classifier>javadoc</classifier>
@@ -174,6 +175,7 @@ binding.setVariable('upstreamProjects', [
   'javadoc-offline-book', // <groupId>com.aoapps</groupId><artifactId>ao-javadoc-offline-book</artifactId>
   'javadoc-resources-book', // <groupId>com.aoapps</groupId><artifactId>ao-javadoc-resources-book</artifactId>
   'lang-book', // <groupId>com.aoapps</groupId><artifactId>ao-lang-book</artifactId>
+  'maven-repository-cache-book', // <groupId>com.aoapps</groupId><artifactId>ao-maven-repository-cache-book</artifactId>
   'messaging/api-book', // <groupId>com.aoapps</groupId><artifactId>ao-messaging-api-book</artifactId>
   'messaging/base-book', // <groupId>com.aoapps</groupId><artifactId>ao-messaging-base-book</artifactId>
   'messaging/bom-book', // <groupId>com.aoapps</groupId><artifactId>ao-messaging-bom-book</artifactId>

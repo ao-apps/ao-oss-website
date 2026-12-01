@@ -154,6 +154,9 @@ along with ao-oss-website.  If not, see <https://www.gnu.org/licenses/>.
   <book name="/lang" cvsworkDirectory="~/maven2/ao/oss/lang/book/src/main/resources-filtered/META-INF/resources/lang">
     <parent book="/" page="/java-libraries.jspx" />
   </book>
+  <book name="/maven-repository-cache" cvsworkDirectory="~/maven2/ao/oss/maven-repository-cache/book/src/main/resources-filtered/META-INF/resources/maven-repository-cache">
+    <parent book="/" page="/maven.jspx" />
+  </book>
   <book name="/messaging" cvsworkDirectory="~/maven2/ao/oss/messaging/book/src/main/resources-filtered/META-INF/resources/messaging">
     <parent book="/" page="/category-messaging.jspx" />
   </book>

@@ -394,6 +394,10 @@ along with ao-oss-website.  If not, see <https://www.gnu.org/licenses/>.
                       <destFileName>ao-lang-javadoc.jar</destFileName>
                     </dependency>
                     <dependency>
+                      <groupId>com.aoapps</groupId><artifactId>ao-maven-repository-cache</artifactId><classifier>javadoc</classifier>
+                      <destFileName>ao-maven-repository-cache-javadoc.jar</destFileName>
+                    </dependency>
+                    <dependency>
                       <groupId>com.aoapps</groupId><artifactId>ao-messaging-api</artifactId><classifier>javadoc</classifier>
                       <destFileName>ao-messaging-api-javadoc.jar</destFileName>
                     </dependency>
@@ -674,6 +678,7 @@ along with ao-oss-website.  If not, see <https://www.gnu.org/licenses/>.
                     <!-- No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-javadoc-offline</artifactId><classifier>javadoc</classifier> -->
                     <!-- No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-javadoc-resources</artifactId><classifier>javadoc</classifier> -->
                     <create-javadoc-webresource groupId="com.aoapps" artifactId="ao-lang" path="/lang" />
+                    <create-javadoc-webresource groupId="com.aoapps" artifactId="ao-maven-repository-cache" path="/maven-repository-cache" />
                     <create-javadoc-webresource groupId="com.aoapps" artifactId="ao-messaging-api" path="/messaging/api" />
                     <create-javadoc-webresource groupId="com.aoapps" artifactId="ao-messaging-base" path="/messaging/base" />
                     <!-- No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-messaging-bom</artifactId><classifier>javadoc</classifier> -->
@@ -894,6 +899,11 @@ along with ao-oss-website.  If not, see <https://www.gnu.org/licenses/>.
         <!-- No apidocs: <groupId>com.aoapps</groupId><artifactId>ao-javadoc-resources</artifactId><classifier>javadoc</classifier> -->
         <dependency>
           <groupId>com.aoapps</groupId><artifactId>ao-lang</artifactId><version>5.9.0-SNAPSHOT</version><classifier>javadoc</classifier>
+          <scope>provided</scope>
+          <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions>
+        </dependency>
+        <dependency>
+          <groupId>com.aoapps</groupId><artifactId>maven-repository-cache</artifactId><version>1.0.0-SNAPSHOT</version><classifier>javadoc</classifier>
           <scope>provided</scope>
           <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions>
         </dependency>
@@ -1225,6 +1235,9 @@ along with ao-oss-website.  If not, see <https://www.gnu.org/licenses/>.
       </dependency>
       <dependency>
         <groupId>com.aoapps</groupId><artifactId>ao-lang-book</artifactId><version>5.9.0-SNAPSHOT</version>
+      </dependency>
+      <dependency>
+        <groupId>com.aoapps</groupId><artifactId>ao-maven-repository-cache-book</artifactId><version>1.0.0-SNAPSHOT</version>
       </dependency>
       <dependency>
         <groupId>com.aoapps</groupId><artifactId>ao-messaging-api-book</artifactId><version>3.2.0-POST-SNAPSHOT</version>
@@ -1724,6 +1737,9 @@ along with ao-oss-website.  If not, see <https://www.gnu.org/licenses/>.
     </dependency>
     <dependency>
       <groupId>com.aoapps</groupId><artifactId>ao-lang-book</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.aoapps</groupId><artifactId>ao-maven-repository-cache-book</artifactId>
     </dependency>
     <dependency>
       <groupId>com.aoapps</groupId><artifactId>ao-messaging-api-book</artifactId>

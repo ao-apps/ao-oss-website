@@ -62,6 +62,7 @@ module com.aoapps.oss.website {
   requires com.aoapps.javadoc.offline.book; // <groupId>com.aoapps</groupId><artifactId>ao-javadoc-offline-book</artifactId>
   requires com.aoapps.javadoc.resources.book; // <groupId>com.aoapps</groupId><artifactId>ao-javadoc-resources-book</artifactId>
   requires com.aoapps.lang.book; // <groupId>com.aoapps</groupId><artifactId>ao-lang-book</artifactId>
+  requires com.aoapps.maven.repository.cache.book; // <groupId>com.aoapps</groupId><artifactId>ao-maven-repository-cache-book</artifactId>
   requires com.aoapps.messaging.api.book; // <groupId>com.aoapps</groupId><artifactId>ao-messaging-api-book</artifactId>
   requires com.aoapps.messaging.base.book; // <groupId>com.aoapps</groupId><artifactId>ao-messaging-base-book</artifactId>
   requires com.aoapps.messaging.bom.book; // <groupId>com.aoapps</groupId><artifactId>ao-messaging-bom-book</artifactId>
